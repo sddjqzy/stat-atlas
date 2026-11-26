@@ -1,0 +1,128 @@
+indicator,year,value,unit,source
+GDP (current prices),2015,68.9,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2016,74.6,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2017,83.2,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2018,91.9,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2019,98.7,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2020,101.4,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2021,114.9,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2022,120.5,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2023,126.6,trillion yuan,National Bureau of Statistics of China
+GDP (current prices),2024,134.9,trillion yuan,National Bureau of Statistics of China
+GDP real growth,2015,6.9,percent,National Bureau of Statistics of China
+GDP real growth,2016,6.8,percent,National Bureau of Statistics of China
+GDP real growth,2017,6.9,percent,National Bureau of Statistics of China
+GDP real growth,2018,6.7,percent,National Bureau of Statistics of China
+GDP real growth,2019,6.0,percent,National Bureau of Statistics of China
+GDP real growth,2020,2.2,percent,National Bureau of Statistics of China
+GDP real growth,2021,8.6,percent,National Bureau of Statistics of China
+GDP real growth,2022,3.0,percent,National Bureau of Statistics of China
+GDP real growth,2023,5.2,percent,National Bureau of Statistics of China
+GDP real growth,2024,5.0,percent,National Bureau of Statistics of China
+GDP (current US dollars),2015,11.06,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2016,11.23,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2017,12.31,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2018,13.89,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2019,14.28,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2020,14.69,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2021,17.82,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2022,18.32,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2023,18.27,trillion US dollars,World Bank World Development Indicators
+GDP (current US dollars),2024,18.74,trillion US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2015,8063,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2016,8148,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2017,8881,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2018,9977,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2019,10262,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2020,10411,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2021,12617,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2022,12971,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2023,12951,US dollars,World Bank World Development Indicators
+GDP per capita (current US dollars),2024,13303,US dollars,World Bank World Development Indicators
+Total population (year-end),2015,1374.62,million persons,National Bureau of Statistics of China
+Total population (year-end),2016,1382.71,million persons,National Bureau of Statistics of China
+Total population (year-end),2017,1390.08,million persons,National Bureau of Statistics of China
+Total population (year-end),2018,1395.38,million persons,National Bureau of Statistics of China
+Total population (year-end),2019,1400.05,million persons,National Bureau of Statistics of China
+Total population (year-end),2020,1411.78,million persons,National Bureau of Statistics of China
+Total population (year-end),2021,1412.60,million persons,National Bureau of Statistics of China
+Total population (year-end),2022,1411.75,million persons,National Bureau of Statistics of China
+Total population (year-end),2023,1409.67,million persons,National Bureau of Statistics of China
+Total population (year-end),2024,1408.28,million persons,National Bureau of Statistics of China
+Births,2015,1655,ten thousand persons,National Bureau of Statistics of China
+Births,2016,1786,ten thousand persons,National Bureau of Statistics of China
+Births,2017,1723,ten thousand persons,National Bureau of Statistics of China
+Births,2018,1523,ten thousand persons,National Bureau of Statistics of China
+Births,2019,1465,ten thousand persons,National Bureau of Statistics of China
+Births,2020,1200,ten thousand persons,National Bureau of Statistics of China
+Births,2021,1062,ten thousand persons,National Bureau of Statistics of China
+Births,2022,956,ten thousand persons,National Bureau of Statistics of China
+Births,2023,902,ten thousand persons,National Bureau of Statistics of China
+Births,2024,954,ten thousand persons,National Bureau of Statistics of China
+Deaths,2015,975,ten thousand persons,National Bureau of Statistics of China
+Deaths,2016,977,ten thousand persons,National Bureau of Statistics of China
+Deaths,2017,986,ten thousand persons,National Bureau of Statistics of China
+Deaths,2018,993,ten thousand persons,National Bureau of Statistics of China
+Deaths,2019,998,ten thousand persons,National Bureau of Statistics of China
+Deaths,2020,995,ten thousand persons,National Bureau of Statistics of China
+Deaths,2021,1014,ten thousand persons,National Bureau of Statistics of China
+Deaths,2022,1041,ten thousand persons,National Bureau of Statistics of China
+Deaths,2023,1110,ten thousand persons,National Bureau of Statistics of China
+Deaths,2024,1093,ten thousand persons,National Bureau of Statistics of China
+Urbanization rate (resident population),2015,56.1,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2016,57.4,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2017,58.5,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2018,59.6,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2019,60.6,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2020,63.9,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2021,64.7,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2022,65.2,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2023,66.2,percent,National Bureau of Statistics of China
+Urbanization rate (resident population),2024,67.0,percent,National Bureau of Statistics of China
+CPI change,2015,1.4,percent,National Bureau of Statistics of China
+CPI change,2016,2.0,percent,National Bureau of Statistics of China
+CPI change,2017,1.6,percent,National Bureau of Statistics of China
+CPI change,2018,2.1,percent,National Bureau of Statistics of China
+CPI change,2019,2.9,percent,National Bureau of Statistics of China
+CPI change,2020,2.5,percent,National Bureau of Statistics of China
+CPI change,2021,0.9,percent,National Bureau of Statistics of China
+CPI change,2022,2.0,percent,National Bureau of Statistics of China
+CPI change,2023,0.2,percent,National Bureau of Statistics of China
+CPI change,2024,0.2,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2018,4.9,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2019,5.2,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2020,5.6,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2021,5.1,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2022,5.6,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2023,5.2,percent,National Bureau of Statistics of China
+Surveyed urban unemployment rate,2024,5.1,percent,National Bureau of Statistics of China
+Per capita disposable income,2015,21966,yuan,National Bureau of Statistics of China
+Per capita disposable income,2016,23821,yuan,National Bureau of Statistics of China
+Per capita disposable income,2017,25974,yuan,National Bureau of Statistics of China
+Per capita disposable income,2018,28228,yuan,National Bureau of Statistics of China
+Per capita disposable income,2019,30733,yuan,National Bureau of Statistics of China
+Per capita disposable income,2020,32189,yuan,National Bureau of Statistics of China
+Per capita disposable income,2021,35128,yuan,National Bureau of Statistics of China
+Per capita disposable income,2022,36883,yuan,National Bureau of Statistics of China
+Per capita disposable income,2023,39218,yuan,National Bureau of Statistics of China
+Per capita disposable income,2024,41314,yuan,National Bureau of Statistics of China
+Goods exports,2015,2.27,trillion US dollars,General Administration of Customs
+Goods exports,2016,2.10,trillion US dollars,General Administration of Customs
+Goods exports,2017,2.26,trillion US dollars,General Administration of Customs
+Goods exports,2018,2.49,trillion US dollars,General Administration of Customs
+Goods exports,2019,2.50,trillion US dollars,General Administration of Customs
+Goods exports,2020,2.59,trillion US dollars,General Administration of Customs
+Goods exports,2021,3.36,trillion US dollars,General Administration of Customs
+Goods exports,2022,3.60,trillion US dollars,General Administration of Customs
+Goods exports,2023,3.38,trillion US dollars,General Administration of Customs
+Goods exports,2024,3.58,trillion US dollars,General Administration of Customs
+Goods imports,2015,1.68,trillion US dollars,General Administration of Customs
+Goods imports,2016,1.59,trillion US dollars,General Administration of Customs
+Goods imports,2017,1.84,trillion US dollars,General Administration of Customs
+Goods imports,2018,2.14,trillion US dollars,General Administration of Customs
+Goods imports,2019,2.08,trillion US dollars,General Administration of Customs
+Goods imports,2020,2.06,trillion US dollars,General Administration of Customs
+Goods imports,2021,2.69,trillion US dollars,General Administration of Customs
+Goods imports,2022,2.72,trillion US dollars,General Administration of Customs
+Goods imports,2023,2.56,trillion US dollars,General Administration of Customs
+Goods imports,2024,2.59,trillion US dollars,General Administration of Customs
